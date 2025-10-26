@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume — ชื่อนักศึกษา</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  >
+
+  <!-- ลิงก์ไปยังไฟล์ CSS ของเรา -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Resume</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#employment">Employment</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-3 text-center">
+          <img src="image/image1.jpg" alt="Profile photo" class="profile-img">
+        </div>
+        <div class="col-md-9">
+          <h1 class="display-6 mb-0">กัญญาพัชร   ธารณะกลาง</h1>
+          <p class="mb-1"><em>สาขาวิชา: เทคโนโลยีสารสนเทศ</em></p>
+          <p class="mb-0">คณะการจัดการธุรกิจและเทคโนโลยีสารสนเทศ</p>
+          <p class="mb-0">
+            สถาบัน: <a href="http://pim.ac.th" target="_blank">Panyapiwat Institute of Management (PIM)</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Sections -->
+  <main class="container my-4">
+    <section id="about">
+      <h2>About Me</h2>
+      <hr class="divider">
+      <p>ฉันเป็นนักศึกษาสาขาเทคโนโลยีสารสนเทศที่ชื่นชอบการพัฒนาเว็บไซต์และงานออกแบบระบบ ชอบเรียนรู้เทคโนโลยีใหม่ ๆ และมีความสนใจด้าน Frontend & UI Design สามารถทำงานเป็นทีมและปรับตัวได้ดี พร้อมพัฒนาทักษะเพื่อนำไปใช้จริงในงานฝึกงาน</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <hr class="divider">
+      <ul>
+        <li>ปัจจุบัน: ปริญญาตรี สาขาเทคโนโลยีสารสนเทศ ,PIM</li>
+        <li>ปวส.สถาบันจิตรลดา (วิชาชีพ)</li>
+        <li>ปวช.สถาบันจิตรลดา (วิชาชีพ)</li>
+      </ul>
+    </section>
+
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <hr class="divider">
+      <p>HTML, CSS JavaScript (พื้นฐาน)</p>
+      <p>การออกแบบ UX/UI </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <hr class="divider">
+      <ol>
+        <li>Email:6752100730@stu.pim.ac.th</li>
+        <li>Phone: 064-927-5651 </li>
+        <li>Address: จังหวัด นนทบุรี</li>
+        
+      </ol>
+    </section>
+  </main>
+
+  <footer class="text-center py-3 bg-light">
+    © 2025 — Kanyapat Tharanaklang 
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        const nav = document.querySelector('.navbar-collapse');
+        if (nav.classList.contains('show')) {
+          const collapse = bootstrap.Collapse.getInstance(nav);
+          collapse.hide();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
